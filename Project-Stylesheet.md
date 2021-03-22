@@ -1,4 +1,4 @@
-# ## These rules define naming conventions in the project.
+## These rules define naming conventions in the project.
 
 
 An effort should be made to make identifiers descriptive. Verbose names should be avoided where possible.
