@@ -29,7 +29,7 @@ Sandy
 ## Update code to match style guide 
 
 Retroactively go through current code to update to match style guide. <br>
-Millie/Leia
+Leia
 
 
 
