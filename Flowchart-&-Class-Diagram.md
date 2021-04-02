@@ -3,3 +3,5 @@
 
 ## Project Class Diagram: 
 ![](https://imgur.com/rqvolk4.png)
+
+![](https://imgur.com/7dGPrxJ.png)
