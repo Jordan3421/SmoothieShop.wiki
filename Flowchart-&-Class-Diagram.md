@@ -5,4 +5,4 @@
 ![](https://imgur.com/rqvolk4.png)
 
 UML:
-![](https://imgur.com/7dGPrxJ.png)
+![](https://imgur.com/aRqk5Kk.png)
