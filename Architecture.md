@@ -7,7 +7,7 @@
 UML:
 ![](https://imgur.com/aRqk5Kk.png)
 
-The architecture as shown in the above diagrams, is to read data from the csv files we have which contain the menu for the Smoothie Shop and also the custom ingredients. We have a ReadCSVFile class which is using an adapter interface to allow the functionality to be swapped out, and within this class it goes through the csv file and adds the information to a list. We are then using the functions within ReadCSVFile class inside another class ReadSmoothieFile which is specifically made for reading the smoothie menu and returns the list. 
+The architecture as shown in the above diagrams, is to read data from the csv files we have which contain the menu for the Smoothie Shop and also the custom ingredients. We have a ReadCSVFile class which is using an adapter interface to allow the functionality to be swapped out for testing purposes and within this class it goes through the csv file and adds the information to a list. We are then using the functions within ReadCSVFile class inside another class ReadSmoothieFile which is specifically made for reading the smoothie menu and returns the list. 
 
 The ReadSmoothieFile class is then used within the main class of the program, CustomerOrder. Within this class, we have various functions to deal with the customers order. addItem function is used to go through the data contained within ReadSmoothieFile and then uses InputConsole class to present the option to the user for picking the smoothies they want based on the number on the menu. The option selected by the user is then added to another list which contains their order. If the customer selects custom smoothie, the custom smoothie class is called so they can create their own smoothie. 
 
