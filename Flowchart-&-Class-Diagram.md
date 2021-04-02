@@ -4,4 +4,5 @@
 ## Project Class Diagram: 
 ![](https://imgur.com/rqvolk4.png)
 
+UML:
 ![](https://imgur.com/7dGPrxJ.png)
